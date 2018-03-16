@@ -77,9 +77,6 @@ export const googleAfterRedirection = (firebase, config, stateSetter) => {
           googleAccessToken: token
         });
       }
-      stateSetter({
-        googleRedirectEnabled: false
-      });
     })
     .catch(error => {
       stateSetter({
